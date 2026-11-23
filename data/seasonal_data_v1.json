@@ -1,6 +1,6 @@
 {
-  "dataVersion": "2026.11.16-001",
-  "generatedAt": "2026-11-16T03:49:31+09:00",
+  "dataVersion": "2026.11.23-001",
+  "generatedAt": "2026-11-23T04:45:04+09:00",
   "schemaVersion": "1.0",
   "sourcePolicy": "docs/seasonal-data-operation.md",
   "regionScope": "全国、1都3県中心",
@@ -2980,8 +2980,8 @@
         "regionType": "spot",
         "displayText": "神奈川県箱根町 芦ノ湖"
       },
-      "commonStatus": "UPCOMING",
-      "categoryStatus": "bud",
+      "commonStatus": "ENDED",
+      "categoryStatus": "ended",
       "description": "標高約720mに位置する美しい芦ノ湖の畔で、富士山を背景に湖畔を取り囲むモミジやブナが赤や黄色に染まります。箱根海賊船などの船上から眺める紅葉のグラデーションや、恩賜箱根公園からの大パノラマが見事です。",
       "recommendationReason": "湖、紅葉の山、そして雪化粧した富士山が重なり合う、日本を代表する最高級の秋の絶景です。",
       "rarityLabel": "秋の特別絶景",
@@ -3019,7 +3019,7 @@
       },
       "toriComment": "湖にうかぶ鳥居の背景に、赤く染まったお山と、天気の良い日は白い富士山まで見えるよ。とっても綺麗でうっとりしちゃう……",
       "weatherComment": "標高が高いから都内より5度以上寒く感じるよ。マフラーや厚手の防寒着を必ず用意してね……",
-      "updatedAt": "2026-05-23T12:00:00+09:00",
+      "updatedAt": "2026-11-23T04:45:04+09:00",
       "lastVerifiedAt": "2026-05-23"
     },
     {

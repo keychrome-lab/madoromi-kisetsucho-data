@@ -2,10 +2,10 @@
   "validationSuccess": true,
   "validationErrors": [],
   "validationWarnings": [],
-  "runAt": "2026-11-16T03:49:31.208252",
+  "runAt": "2026-11-23T04:45:04.279609",
   "summary": {
-    "dataVersion": "2026.11.16-001",
-    "generatedAt": "2026-11-16T03:49:31+09:00",
+    "dataVersion": "2026.11.23-001",
+    "generatedAt": "2026-11-23T04:45:04+09:00",
     "schemaVersion": "1.0",
     "totalItems": 69,
     "categoryCounts": {
@@ -15,8 +15,8 @@
       "EVENT": 25
     },
     "statusCounts": {
-      "ENDED": 30,
-      "UPCOMING": 14,
+      "ENDED": 31,
+      "UPCOMING": 13,
       "CHECKING": 25
     },
     "checkingCount": 25
