@@ -1,6 +1,6 @@
 {
-  "dataVersion": "2026.11.23-001",
-  "generatedAt": "2026-11-23T04:45:04+09:00",
+  "dataVersion": "2026.11.30-001",
+  "generatedAt": "2026-11-30T05:07:33+09:00",
   "schemaVersion": "1.0",
   "sourcePolicy": "docs/seasonal-data-operation.md",
   "regionScope": "全国、1都3県中心",
@@ -1162,8 +1162,8 @@
         "regionType": "spot",
         "displayText": "東京都立川市 昭和記念公園"
       },
-      "commonStatus": "UPCOMING",
-      "categoryStatus": "bud",
+      "commonStatus": "ENDED",
+      "categoryStatus": "ended",
       "description": "園内には黄金色のイチョウ並木（かたらいのイチョウ並木、カナール沿い）と、日本庭園の真っ赤なモミジがあり、対照的な美しさが楽しめます。秋の夜間ライトアップも実施されます。",
       "recommendationReason": "まるで黄金のトンネルのようなイチョウ並木は、歩くだけで心が躍ります。",
       "rarityLabel": "秋の定番",
@@ -1195,7 +1195,7 @@
       },
       "toriComment": "まっ黄色なイチョウの葉っぱが、地面に黄色の絨毯を作ってきれいなんだよ。日本庭園のモミジもおすすめだよ……",
       "weatherComment": "敷地がものすごく広いから、自転車をレンタルして回るのもいいかもね……",
-      "updatedAt": "2026-05-23T12:00:00+09:00",
+      "updatedAt": "2026-11-30T05:07:33+09:00",
       "lastVerifiedAt": "2026-05-23"
     },
     {
